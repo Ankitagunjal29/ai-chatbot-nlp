@@ -1,0 +1,59 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": ["Hi", "Hello", "Hey", "Good morning", "Is anyone there?"],
+        "responses": ["Hello! How can I help you today?", "Hi there! What can I do for you?"]
+      },
+      {
+        "tag": "goodbye",
+        "patterns": ["Bye", "See you", "Goodbye", "I'm done"],
+        "responses": ["Goodbye!", "See you later!", "Have a great day!"]
+      },
+      {
+        "tag": "working_hours",
+        "patterns": ["What are your working hours?", "When are you open?", "Office timing", "Are you open on weekends?"],
+        "responses": ["We are open from 9 AM to 6 PM, Monday to Friday."]
+      },
+      {
+        "tag": "order_tracking",
+        "patterns": ["Track my order", "Where is my order?", "Order status", "Delivery update"],
+        "responses": ["Please provide your Order ID so I can look up the current status for you."]
+      },
+      {
+        "tag": "cancel_order",
+        "patterns": ["Cancel my order", "Stop my delivery", "I want to cancel", "Delete my order"],
+        "responses": ["Orders can be cancelled within 30 minutes of placement. Please provide your Order ID to check if it's still eligible for cancellation."]
+      },
+      {
+        "tag": "return_policy",
+        "patterns": ["Return policy", "Can I return product?", "How to return item?", "Refund process"],
+        "responses": ["You can return most products within 7 days of delivery. Would you like to start a return request?"]
+      },
+      {
+        "tag": "payment_issues",
+        "patterns": ["Payment failed", "Card declined", "Payment methods","How can i pay?", "Do you accept UPI?"],
+        "responses": ["We accept all major credit cards and UPI. If your payment failed, please check your billing address or try a different card."]
+      },
+      {
+        "tag": "account_help",
+        "patterns": ["Forgot password", "Can't log in", "Reset my account", "Change my email"],
+        "responses": ["You can reset your password by clicking 'Forgot Password' on the login page. Need me to send you a direct link?"]
+      },
+      {
+        "tag": "troubleshooting",
+        "patterns": ["The website is slow", "App is crashing", "Not working", "Error message", "Promo code not working"],
+        "responses": ["I'm sorry for the technical trouble! Please try clearing your cache or restarting the app. If that doesn't work, let me know the error code."]
+      },
+      {
+        "tag": "contact_human",
+        "patterns": ["Talk to an agent", "Speak to a person", "I want to talk to a human", "Customer service number"],
+        "responses": ["I can connect you to a live agent. Would you like to chat with someone now or receive a call back?"]
+      },
+      {
+        "tag": "fallback",
+        "patterns": [],
+        "responses": ["I'm sorry, I didn't quite catch that. Could you try rephrasing?", "I'm still learning! Could you ask about orders, returns, or store hours?"]
+      }
+    ]
+  }
